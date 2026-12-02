@@ -481,7 +481,7 @@
     "dnesni_session": {
         "datum": "2026-12-02",
         "prihlaseni": {
-            "Sofka": false,
+            "Sofka": true,
             "Jindra": true,
             "Tibor": false,
             "Pavel": false,
