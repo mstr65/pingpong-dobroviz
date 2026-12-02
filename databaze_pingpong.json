@@ -407,6 +407,36 @@
             "datum": "2026-11-25",
             "hrac": "Petr",
             "vyhry": 2
+        },
+        {
+            "id": 69,
+            "datum": "2026-12-02",
+            "hrac": "Jirka",
+            "vyhry": 1
+        },
+        {
+            "id": 70,
+            "datum": "2026-12-02",
+            "hrac": "Sofka",
+            "vyhry": 3
+        },
+        {
+            "id": 71,
+            "datum": "2026-12-02",
+            "hrac": "Pavel",
+            "vyhry": 2
+        },
+        {
+            "id": 72,
+            "datum": "2026-12-02",
+            "hrac": "Jindra",
+            "vyhry": 5
+        },
+        {
+            "id": 73,
+            "datum": "2026-12-02",
+            "hrac": "Vláďa",
+            "vyhry": 3
         }
     ],
     "hraci": [
