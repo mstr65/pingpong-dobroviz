@@ -1,250 +1,184 @@
 {
     "vysledky": [
         {
-            "id": 1,
-            "datum": "2026-09-16",
-            "hrac": "Jarda",
-            "vyhry": 6
-        },
-        {
-            "id": 2,
-            "datum": "2026-09-16",
-            "hrac": "Jirka",
-            "vyhry": 2
-        },
-        {
-            "id": 3,
-            "datum": "2026-09-16",
-            "hrac": "Pavel",
-            "vyhry": 4
-        },
-        {
-            "id": 4,
-            "datum": "2026-09-16",
-            "hrac": "Sofka",
-            "vyhry": 4
-        },
-        {
-            "id": 5,
-            "datum": "2026-09-16",
-            "hrac": "Vláďa",
-            "vyhry": 4
-        },
-        {
-            "id": 6,
-            "datum": "2026-09-23",
-            "hrac": "Jarda",
-            "vyhry": 4
-        },
-        {
-            "id": 7,
-            "datum": "2026-09-23",
-            "hrac": "Jirka",
-            "vyhry": 2
-        },
-        {
-            "id": 8,
-            "datum": "2026-09-23",
-            "hrac": "Miro",
-            "vyhry": 0
-        },
-        {
-            "id": 9,
-            "datum": "2026-09-23",
-            "hrac": "Pavel",
-            "vyhry": 2
-        },
-        {
-            "id": 10,
-            "datum": "2026-09-23",
-            "hrac": "Tibor",
-            "vyhry": 3
-        },
-        {
-            "id": 11,
-            "datum": "2026-09-23",
-            "hrac": "Vláďa",
-            "vyhry": 3
-        },
-        {
-            "id": 12,
-            "datum": "2026-09-30",
-            "hrac": "Jarda",
-            "vyhry": 4
-        },
-        {
-            "id": 13,
-            "datum": "2026-09-30",
+            "id": 72,
+            "datum": "2026-12-02",
             "hrac": "Jindra",
-            "vyhry": 4
-        },
-        {
-            "id": 14,
-            "datum": "2026-09-30",
-            "hrac": "Jirka",
-            "vyhry": 2
-        },
-        {
-            "id": 15,
-            "datum": "2026-09-30",
-            "hrac": "Pavel",
-            "vyhry": 2
-        },
-        {
-            "id": 16,
-            "datum": "2026-09-30",
-            "hrac": "Petr",
             "vyhry": 5
         },
         {
-            "id": 17,
-            "datum": "2026-09-30",
+            "id": 70,
+            "datum": "2026-12-02",
             "hrac": "Sofka",
             "vyhry": 3
         },
         {
-            "id": 18,
-            "datum": "2026-09-30",
+            "id": 73,
+            "datum": "2026-12-02",
             "hrac": "Vláďa",
-            "vyhry": 0
-        },
-        {
-            "id": 19,
-            "datum": "2026-10-07",
-            "hrac": "Jindra",
             "vyhry": 3
         },
         {
-            "id": 20,
-            "datum": "2026-10-07",
+            "id": 71,
+            "datum": "2026-12-02",
+            "hrac": "Pavel",
+            "vyhry": 2
+        },
+        {
+            "id": 69,
+            "datum": "2026-12-02",
             "hrac": "Jirka",
             "vyhry": 1
         },
         {
-            "id": 21,
-            "datum": "2026-10-07",
-            "hrac": "Pavel",
-            "vyhry": 0
-        },
-        {
-            "id": 22,
-            "datum": "2026-10-07",
-            "hrac": "Petr",
-            "vyhry": 6
-        },
-        {
-            "id": 23,
-            "datum": "2026-10-07",
-            "hrac": "Sofka",
-            "vyhry": 2
-        },
-        {
-            "id": 24,
-            "datum": "2026-10-07",
-            "hrac": "Tibor",
-            "vyhry": 2
-        },
-        {
-            "id": 25,
-            "datum": "2026-10-07",
-            "hrac": "Vláďa",
-            "vyhry": 4
-        },
-        {
-            "id": 26,
-            "datum": "2026-10-14",
-            "hrac": "Jarda",
-            "vyhry": 2
-        },
-        {
-            "id": 27,
-            "datum": "2026-10-14",
-            "hrac": "Jirka",
-            "vyhry": 0
-        },
-        {
-            "id": 28,
-            "datum": "2026-10-14",
-            "hrac": "Pavel",
-            "vyhry": 0
-        },
-        {
-            "id": 29,
-            "datum": "2026-10-14",
-            "hrac": "Petr",
-            "vyhry": 3
-        },
-        {
-            "id": 30,
-            "datum": "2026-10-14",
-            "hrac": "Sofka",
-            "vyhry": 4
-        },
-        {
-            "id": 31,
-            "datum": "2026-10-14",
-            "hrac": "Tibor",
-            "vyhry": 2
-        },
-        {
-            "id": 32,
-            "datum": "2026-10-14",
-            "hrac": "Vláďa",
-            "vyhry": 3
-        },
-        {
-            "id": 33,
-            "datum": "2026-10-21",
-            "hrac": "Jarda",
-            "vyhry": 4
-        },
-        {
-            "id": 34,
-            "datum": "2026-10-21",
+            "id": 65,
+            "datum": "2026-11-25",
             "hrac": "Jindra",
-            "vyhry": 4
-        },
-        {
-            "id": 35,
-            "datum": "2026-10-21",
-            "hrac": "Jirka",
-            "vyhry": 1
-        },
-        {
-            "id": 36,
-            "datum": "2026-10-21",
-            "hrac": "Pavel",
-            "vyhry": 3
-        },
-        {
-            "id": 37,
-            "datum": "2026-10-21",
-            "hrac": "Petr",
-            "vyhry": 4
-        },
-        {
-            "id": 38,
-            "datum": "2026-10-21",
-            "hrac": "Tibor",
             "vyhry": 5
         },
         {
-            "id": 39,
-            "datum": "2026-10-21",
+            "id": 67,
+            "datum": "2026-11-25",
+            "hrac": "Jarda",
+            "vyhry": 4
+        },
+        {
+            "id": 64,
+            "datum": "2026-11-25",
+            "hrac": "Sofka",
+            "vyhry": 2
+        },
+        {
+            "id": 66,
+            "datum": "2026-11-25",
+            "hrac": "Vláďa",
+            "vyhry": 2
+        },
+        {
+            "id": 68,
+            "datum": "2026-11-25",
+            "hrac": "Petr",
+            "vyhry": 2
+        },
+        {
+            "id": 63,
+            "datum": "2026-11-25",
+            "hrac": "Jirka",
+            "vyhry": 0
+        },
+        {
+            "id": 59,
+            "datum": "2026-11-18",
+            "hrac": "Jindra",
+            "vyhry": 5
+        },
+        {
+            "id": 62,
+            "datum": "2026-11-18",
+            "hrac": "Petr",
+            "vyhry": 4
+        },
+        {
+            "id": 58,
+            "datum": "2026-11-18",
+            "hrac": "Jirka",
+            "vyhry": 2
+        },
+        {
+            "id": 61,
+            "datum": "2026-11-18",
+            "hrac": "Jarda",
+            "vyhry": 2
+        },
+        {
+            "id": 60,
+            "datum": "2026-11-18",
+            "hrac": "Vláďa",
+            "vyhry": 1
+        },
+        {
+            "id": 57,
+            "datum": "2026-11-11",
+            "hrac": "Petr",
+            "vyhry": 4
+        },
+        {
+            "id": 51,
+            "datum": "2026-11-11",
+            "hrac": "Sofka",
+            "vyhry": 3
+        },
+        {
+            "id": 54,
+            "datum": "2026-11-11",
+            "hrac": "Jindra",
+            "vyhry": 3
+        },
+        {
+            "id": 56,
+            "datum": "2026-11-11",
+            "hrac": "Jarda",
+            "vyhry": 3
+        },
+        {
+            "id": 52,
+            "datum": "2026-11-11",
+            "hrac": "Pavel",
+            "vyhry": 3
+        },
+        {
+            "id": 55,
+            "datum": "2026-11-11",
+            "hrac": "Tibor",
+            "vyhry": 2
+        },
+        {
+            "id": 53,
+            "datum": "2026-11-11",
+            "hrac": "Jirka",
+            "vyhry": 0
+        },
+        {
+            "id": 47,
+            "datum": "2026-11-04",
+            "hrac": "Petr",
+            "vyhry": 4
+        },
+        {
+            "id": 48,
+            "datum": "2026-11-04",
+            "hrac": "Sofka",
+            "vyhry": 4
+        },
+        {
+            "id": 50,
+            "datum": "2026-11-04",
             "hrac": "Vláďa",
             "vyhry": 4
+        },
+        {
+            "id": 49,
+            "datum": "2026-11-04",
+            "hrac": "Tibor",
+            "vyhry": 3
+        },
+        {
+            "id": 45,
+            "datum": "2026-11-04",
+            "hrac": "Jirka",
+            "vyhry": 2
+        },
+        {
+            "id": 46,
+            "datum": "2026-11-04",
+            "hrac": "Pavel",
+            "vyhry": 1
         },
         {
             "id": 40,
             "datum": "2026-10-28",
             "hrac": "Jindra",
             "vyhry": 3
-        },
-        {
-            "id": 41,
-            "datum": "2026-10-28",
-            "hrac": "Jirka",
-            "vyhry": 1
         },
         {
             "id": 42,
@@ -265,178 +199,244 @@
             "vyhry": 2
         },
         {
-            "id": 45,
-            "datum": "2026-11-04",
+            "id": 41,
+            "datum": "2026-10-28",
             "hrac": "Jirka",
-            "vyhry": 2
-        },
-        {
-            "id": 46,
-            "datum": "2026-11-04",
-            "hrac": "Pavel",
             "vyhry": 1
         },
         {
-            "id": 47,
-            "datum": "2026-11-04",
+            "id": 38,
+            "datum": "2026-10-21",
+            "hrac": "Tibor",
+            "vyhry": 5
+        },
+        {
+            "id": 33,
+            "datum": "2026-10-21",
+            "hrac": "Jarda",
+            "vyhry": 4
+        },
+        {
+            "id": 34,
+            "datum": "2026-10-21",
+            "hrac": "Jindra",
+            "vyhry": 4
+        },
+        {
+            "id": 37,
+            "datum": "2026-10-21",
             "hrac": "Petr",
             "vyhry": 4
         },
         {
-            "id": 48,
-            "datum": "2026-11-04",
-            "hrac": "Sofka",
-            "vyhry": 4
-        },
-        {
-            "id": 49,
-            "datum": "2026-11-04",
-            "hrac": "Tibor",
-            "vyhry": 3
-        },
-        {
-            "id": 50,
-            "datum": "2026-11-04",
+            "id": 39,
+            "datum": "2026-10-21",
             "hrac": "Vláďa",
             "vyhry": 4
         },
         {
-            "id": 51,
-            "datum": "2026-11-11",
-            "hrac": "Sofka",
+            "id": 36,
+            "datum": "2026-10-21",
+            "hrac": "Pavel",
             "vyhry": 3
         },
         {
-            "id": 52,
-            "datum": "2026-11-11",
-            "hrac": "Pavel",
+            "id": 35,
+            "datum": "2026-10-21",
+            "hrac": "Jirka",
+            "vyhry": 1
+        },
+        {
+            "id": 30,
+            "datum": "2026-10-14",
+            "hrac": "Sofka",
+            "vyhry": 4
+        },
+        {
+            "id": 29,
+            "datum": "2026-10-14",
+            "hrac": "Petr",
+            "vyhry": 3
+        },
+        {
+            "id": 32,
+            "datum": "2026-10-14",
+            "hrac": "Vláďa",
+            "vyhry": 3
+        },
+        {
+            "id": 26,
+            "datum": "2026-10-14",
+            "hrac": "Jarda",
             "vyhry": 2
         },
         {
-            "id": 53,
-            "datum": "2026-11-11",
+            "id": 31,
+            "datum": "2026-10-14",
+            "hrac": "Tibor",
+            "vyhry": 2
+        },
+        {
+            "id": 27,
+            "datum": "2026-10-14",
             "hrac": "Jirka",
             "vyhry": 0
         },
         {
-            "id": 54,
-            "datum": "2026-11-11",
+            "id": 28,
+            "datum": "2026-10-14",
+            "hrac": "Pavel",
+            "vyhry": 0
+        },
+        {
+            "id": 22,
+            "datum": "2026-10-07",
+            "hrac": "Petr",
+            "vyhry": 6
+        },
+        {
+            "id": 25,
+            "datum": "2026-10-07",
+            "hrac": "Vláďa",
+            "vyhry": 4
+        },
+        {
+            "id": 19,
+            "datum": "2026-10-07",
             "hrac": "Jindra",
             "vyhry": 3
         },
         {
-            "id": 55,
-            "datum": "2026-11-11",
+            "id": 23,
+            "datum": "2026-10-07",
+            "hrac": "Sofka",
+            "vyhry": 2
+        },
+        {
+            "id": 24,
+            "datum": "2026-10-07",
             "hrac": "Tibor",
             "vyhry": 2
         },
         {
-            "id": 56,
-            "datum": "2026-11-11",
-            "hrac": "Jarda",
-            "vyhry": 3
-        },
-        {
-            "id": 57,
-            "datum": "2026-11-11",
-            "hrac": "Petr",
-            "vyhry": 4
-        },
-        {
-            "id": 58,
-            "datum": "2026-11-18",
+            "id": 20,
+            "datum": "2026-10-07",
             "hrac": "Jirka",
-            "vyhry": 2
-        },
-        {
-            "id": 59,
-            "datum": "2026-11-18",
-            "hrac": "Jindra",
-            "vyhry": 5
-        },
-        {
-            "id": 60,
-            "datum": "2026-11-18",
-            "hrac": "Vláďa",
             "vyhry": 1
         },
         {
-            "id": 61,
-            "datum": "2026-11-18",
-            "hrac": "Jarda",
-            "vyhry": 2
-        },
-        {
-            "id": 62,
-            "datum": "2026-11-18",
-            "hrac": "Petr",
-            "vyhry": 4
-        },
-        {
-            "id": 63,
-            "datum": "2026-11-25",
-            "hrac": "Jirka",
+            "id": 21,
+            "datum": "2026-10-07",
+            "hrac": "Pavel",
             "vyhry": 0
         },
         {
-            "id": 64,
-            "datum": "2026-11-25",
-            "hrac": "Sofka",
-            "vyhry": 2
-        },
-        {
-            "id": 65,
-            "datum": "2026-11-25",
-            "hrac": "Jindra",
+            "id": 16,
+            "datum": "2026-09-30",
+            "hrac": "Petr",
             "vyhry": 5
         },
         {
-            "id": 66,
-            "datum": "2026-11-25",
-            "hrac": "Vláďa",
-            "vyhry": 2
-        },
-        {
-            "id": 67,
-            "datum": "2026-11-25",
+            "id": 12,
+            "datum": "2026-09-30",
             "hrac": "Jarda",
             "vyhry": 4
         },
         {
-            "id": 68,
-            "datum": "2026-11-25",
-            "hrac": "Petr",
-            "vyhry": 2
+            "id": 13,
+            "datum": "2026-09-30",
+            "hrac": "Jindra",
+            "vyhry": 4
         },
         {
-            "id": 69,
-            "datum": "2026-12-02",
-            "hrac": "Jirka",
-            "vyhry": 1
-        },
-        {
-            "id": 70,
-            "datum": "2026-12-02",
+            "id": 17,
+            "datum": "2026-09-30",
             "hrac": "Sofka",
             "vyhry": 3
         },
         {
-            "id": 71,
-            "datum": "2026-12-02",
+            "id": 14,
+            "datum": "2026-09-30",
+            "hrac": "Jirka",
+            "vyhry": 2
+        },
+        {
+            "id": 15,
+            "datum": "2026-09-30",
             "hrac": "Pavel",
             "vyhry": 2
         },
         {
-            "id": 72,
-            "datum": "2026-12-02",
-            "hrac": "Jindra",
-            "vyhry": 5
+            "id": 18,
+            "datum": "2026-09-30",
+            "hrac": "Vláďa",
+            "vyhry": 0
         },
         {
-            "id": 73,
-            "datum": "2026-12-02",
+            "id": 6,
+            "datum": "2026-09-23",
+            "hrac": "Jarda",
+            "vyhry": 4
+        },
+        {
+            "id": 10,
+            "datum": "2026-09-23",
+            "hrac": "Tibor",
+            "vyhry": 3
+        },
+        {
+            "id": 11,
+            "datum": "2026-09-23",
             "hrac": "Vláďa",
             "vyhry": 3
+        },
+        {
+            "id": 7,
+            "datum": "2026-09-23",
+            "hrac": "Jirka",
+            "vyhry": 2
+        },
+        {
+            "id": 9,
+            "datum": "2026-09-23",
+            "hrac": "Pavel",
+            "vyhry": 2
+        },
+        {
+            "id": 8,
+            "datum": "2026-09-23",
+            "hrac": "Miro",
+            "vyhry": 0
+        },
+        {
+            "id": 1,
+            "datum": "2026-09-16",
+            "hrac": "Jarda",
+            "vyhry": 6
+        },
+        {
+            "id": 3,
+            "datum": "2026-09-16",
+            "hrac": "Pavel",
+            "vyhry": 4
+        },
+        {
+            "id": 4,
+            "datum": "2026-09-16",
+            "hrac": "Sofka",
+            "vyhry": 4
+        },
+        {
+            "id": 5,
+            "datum": "2026-09-16",
+            "hrac": "Vláďa",
+            "vyhry": 4
+        },
+        {
+            "id": 2,
+            "datum": "2026-09-16",
+            "hrac": "Jirka",
+            "vyhry": 2
         }
     ],
     "hraci": [
@@ -509,15 +509,15 @@
         }
     ],
     "dnesni_session": {
-        "datum": "2026-12-02",
+        "datum": "2026-12-09",
         "prihlaseni": {
-            "Sofka": true,
-            "Jindra": true,
+            "Sofka": false,
+            "Jindra": false,
             "Tibor": false,
-            "Pavel": true,
+            "Pavel": false,
             "Jarda": false,
-            "Vláďa": true,
-            "Jirka": true,
+            "Vláďa": false,
+            "Jirka": false,
             "Petr": false,
             "Miro": false,
             "Franta": false,
