@@ -512,7 +512,7 @@
         "datum": "2026-12-30",
         "prihlaseni": {
             "Sofka": false,
-            "Jindra": false,
+            "Jindra": true,
             "Tibor": false,
             "Pavel": true,
             "Jarda": false,
