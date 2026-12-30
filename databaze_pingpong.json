@@ -437,6 +437,30 @@
             "datum": "2026-09-16",
             "hrac": "Jirka",
             "vyhry": 2
+        },
+        {
+            "id": 74,
+            "datum": "2026-12-30",
+            "hrac": "Pavel",
+            "vyhry": 4
+        },
+        {
+            "id": 75,
+            "datum": "2026-12-30",
+            "hrac": "Jindra",
+            "vyhry": 1
+        },
+        {
+            "id": 76,
+            "datum": "2026-12-30",
+            "hrac": "Vláďa",
+            "vyhry": 2
+        },
+        {
+            "id": 77,
+            "datum": "2026-12-30",
+            "hrac": "Miro",
+            "vyhry": 1
         }
     ],
     "hraci": [
